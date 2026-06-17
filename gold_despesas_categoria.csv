@@ -1,0 +1,133 @@
+AnoMes;Categoria;Natureza;Total_Despesas;Total_Orcamento;Total_Desvio
+2025-06;Folha de pagamento;Despesa fixa;896243.54;925810.08;30415.72
+2025-07;Folha de pagamento;Despesa fixa;811106.53;784469.79;26636.74
+2025-05;Folha de pagamento;Despesa fixa;671750.08;716578.98;14260.65
+2025-10;Folha de pagamento;Despesa fixa;490096.94;578004.9299999999;-3750.8999999999987
+2025-08;Matéria-prima;Despesa operacional;489136.02;573527.7;-2135.15
+2025-05;Matéria-prima;Despesa operacional;449117.52;436883.06;12234.46
+2025-09;Folha de pagamento;Despesa fixa;447363.73;433917.32;13446.41
+2025-03;Folha de pagamento;Despesa fixa;415353.41;422444.74;-7091.329999999999
+2025-08;Folha de pagamento;Despesa fixa;388961.85;384896.06;4065.79
+2025-02;Matéria-prima;Despesa operacional;364366.8;351986.27;12380.529999999999
+2025-01;Folha de pagamento;Despesa fixa;355728.28;364491.16;-8762.880000000001
+2025-03;Matéria-prima;Despesa operacional;354375.24;341543.49;12831.75
+2025-02;Folha de pagamento;Despesa fixa;322476.32;338553.36;-16077.039999999999
+2025-06;Impostos;Tributos;305969.09;301843.28;4125.8099999999995
+2025-06;Matéria-prima;Despesa operacional;301797.75;334409.74;-992.1100000000004
+2025-10;Matéria-prima;Despesa operacional;296163.41;372975.42000000004;3969.59
+2025-02;Impostos;Tributos;287770.39;317152.43;-633.8299999999999
+2025-04;Matéria-prima;Despesa operacional;280922.31;388379.22;-8740.970000000001
+2025-08;Impostos;Tributos;272398.31;314019.02;7170.77
+2025-06;Energia elétrica;Despesa fixa;249374.72;245416.94999999998;3957.7700000000004
+2025-07;Matéria-prima;Despesa operacional;239816.03;297063.94;3934.5899999999997
+2025-06;Transporte;Despesa operacional;217136.97;222524.01;-5387.04
+2025-07;Impostos;Tributos;205504.49;221546.01;5613.63
+2025-04;Impostos;Tributos;202393.86;233557.0;-9659.8
+2025-10;Transporte;Despesa operacional;194310.24;193260.96;1049.2799999999997
+2025-09;Impostos;Tributos;187656.3;215493.14;5892.88
+2025-04;Energia elétrica;Despesa fixa;178510.95;199219.36;-1360.27
+2025-05;Impostos;Tributos;176798.05;171525.9;5272.150000000001
+2025-06;Marketing e vendas;Despesa comercial;169758.25;177820.67;-2577.04
+2025-07;Energia elétrica;Despesa fixa;163738.41;163059.24;679.1699999999996
+2025-07;Transporte;Despesa operacional;162134.55;166484.58;-4350.03
+2025-08;Transporte;Despesa operacional;152687.61;179182.25;-1852.5899999999997
+2025-04;Folha de pagamento;Despesa fixa;150442.76;154169.43;-3726.67
+2025-04;Transporte;Despesa operacional;145502.57;147652.32;-2149.75
+2025-08;Energia elétrica;Despesa fixa;137416.47999999998;133939.86;3476.62
+2025-10;Energia elétrica;Despesa fixa;136164.76;201621.24;-636.3299999999997
+2025-03;Impostos;Tributos;134057.53;130949.88;3107.6499999999996
+2025-03;Transporte;Despesa operacional;130599.32;144020.75;-3744.04
+2025-08;Manutenção industrial;Despesa operacional;126164.44;138085.61;-1455.07
+2025-07;Juros e tarifas bancárias;Despesa financeira;124419.19;126696.7;-2277.5099999999998
+2025-01;Impostos;Tributos;123784.5;132411.22;-8626.720000000001
+2025-08;Embalagens;Despesa operacional;116844.62;129282.95999999999;301.3299999999999
+2025-10;Impostos;Tributos;114881.25;116292.49;-1411.24
+2025-09;Transporte;Despesa operacional;111369.31999999999;108273.23;3096.09
+2025-06;Despesas administrativas;Despesa fixa;110831.01000000001;111882.94;-1051.9299999999998
+2025-06;Embalagens;Despesa operacional;110682.17;112777.78;-2095.61
+2025-02;Transporte;Despesa operacional;110060.0;122550.02;-4165.99
+2025-05;Energia elétrica;Despesa fixa;106014.01000000001;108853.21999999999;-2839.21
+2025-08;Despesas administrativas;Despesa fixa;105415.49;114022.86;-347.9499999999997
+2025-10;Marketing e vendas;Despesa comercial;99945.92;137058.87;2342.83
+2025-05;Transporte;Despesa operacional;98616.41;108866.42;1078.42
+2025-04;Manutenção industrial;Despesa operacional;98600.5;102822.67;1779.8600000000001
+2025-06;Sistemas e TI;Despesa fixa;96704.14;121044.53;1105.59
+2025-09;Manutenção industrial;Despesa operacional;94566.16;94505.81999999999;60.33999999999992
+2025-06;Manutenção industrial;Despesa operacional;93474.63;99576.33;3541.72
+2025-10;Juros e tarifas bancárias;Despesa financeira;91198.63;88613.49;2585.1400000000003
+2025-04;Marketing e vendas;Despesa comercial;90912.49;88464.29;2448.2
+2025-07;Embalagens;Despesa operacional;90003.14;94036.78;2415.88
+2025-03;Energia elétrica;Despesa fixa;87277.82;91085.37;-3807.55
+2025-01;Matéria-prima;Despesa operacional;84130.52;122112.05;2715.86
+2025-01;Energia elétrica;Despesa fixa;83153.86;83780.63;-626.7699999999999
+2025-09;Energia elétrica;Despesa fixa;80404.67;83723.39;-3318.7200000000003
+2025-09;Marketing e vendas;Despesa comercial;79730.41;80834.67;-1104.26
+2025-08;Marketing e vendas;Despesa comercial;78224.19;75541.49;2682.7
+2025-10;Manutenção industrial;Despesa operacional;78000.55;75847.81;2152.74
+2025-09;Juros e tarifas bancárias;Despesa financeira;76489.94;76536.4;-46.46000000000001
+2025-10;Sistemas e TI;Despesa fixa;75688.03;96995.36;-1336.44
+2025-03;Manutenção industrial;Despesa operacional;75658.22;94682.42;2253.94
+2025-10;Embalagens;Despesa operacional;73545.15;72991.34;553.81
+2025-03;Marketing e vendas;Despesa comercial;72894.17;71381.11;1513.06
+2025-02;Embalagens;Despesa operacional;70789.65;84743.9;-2083.41
+2025-02;Manutenção industrial;Despesa operacional;70130.66;67412.56;2718.1000000000004
+2025-09;Matéria-prima;Despesa operacional;69479.82;157885.74000000002;-6626.96
+2025-04;Sistemas e TI;Despesa fixa;68421.12;64829.24;3591.88
+2025-07;Manutenção industrial;Despesa operacional;66201.4;82113.58;2480.87
+2025-08;Sistemas e TI;Despesa fixa;65021.770000000004;63550.13;1471.6399999999999
+2025-05;Embalagens;Despesa operacional;60336.5;61478.81;-1142.31
+2025-02;Energia elétrica;Despesa fixa;58799.740000000005;71985.68;1786.8100000000004
+2025-05;Sistemas e TI;Despesa fixa;57794.53;65974.89;-994.2299999999999
+2025-04;Juros e tarifas bancárias;Despesa financeira;57689.93;62432.33;-4742.4
+2025-03;Sistemas e TI;Despesa fixa;57395.44;64686.57;-1151.6000000000001
+2025-04;Despesas administrativas;Despesa fixa;55787.479999999996;56019.32;-231.83999999999992
+2025-02;Juros e tarifas bancárias;Despesa financeira;55682.0;66147.92;619.4999999999998
+2025-03;Despesas administrativas;Despesa fixa;55335.2;67072.99;-3376.95
+2025-10;Despesas administrativas;Despesa fixa;55032.880000000005;55260.88;-228.00000000000006
+2025-04;Embalagens;Despesa operacional;53770.020000000004;80821.54000000001;2105.27
+2025-09;Embalagens;Despesa operacional;53313.19;54030.6;-717.4099999999997
+2025-03;Embalagens;Despesa operacional;50110.7;46543.79;3566.91
+2025-09;Sistemas e TI;Despesa fixa;49894.0;48613.03;1280.97
+2025-02;Marketing e vendas;Despesa comercial;48297.96;59720.31;-243.39999999999986
+2025-07;Sistemas e TI;Despesa fixa;47983.009999999995;47792.82;190.19000000000005
+2025-05;Marketing e vendas;Despesa comercial;45700.94;46384.45;-683.51
+2024-12;Folha de pagamento;Despesa fixa;45672.56;45313.78;358.78
+2025-05;Manutenção industrial;Despesa operacional;43645.01;53103.01;1274.96
+2025-01;Embalagens;Despesa operacional;41553.17;44278.11;-2724.9400000000005
+2025-09;Despesas administrativas;Despesa fixa;41332.8;42202.899999999994;-870.0999999999999
+2025-06;Juros e tarifas bancárias;Despesa financeira;38203.33;39497.990000000005;-1294.6599999999999
+2025-07;Marketing e vendas;Despesa comercial;36233.0;48285.65;-1448.0499999999997
+2025-05;Despesas administrativas;Despesa fixa;36097.06;35178.91;918.15
+2025-05;Juros e tarifas bancárias;Despesa financeira;32310.93;39462.69;-466.6
+2025-08;Juros e tarifas bancárias;Despesa financeira;31976.12;40856.24;-765.78
+2025-07;Despesas administrativas;Despesa fixa;30058.620000000003;28672.92;1385.7
+2025-02;Despesas administrativas;Despesa fixa;28228.239999999998;28787.11;-558.87
+2025-02;Sistemas e TI;Despesa fixa;26804.52;33522.95;-1609.05
+2025-01;Sistemas e TI;Despesa fixa;23287.72;23490.07;-202.35000000000002
+2025-01;Juros e tarifas bancárias;Despesa financeira;21237.32;27326.25;2606.7
+2025-03;Juros e tarifas bancárias;Despesa financeira;19429.73;20136.84;-707.1099999999999
+2025-01;Manutenção industrial;Despesa operacional;16808.65;16562.83;245.82
+2025-01;Transporte;Despesa operacional;14465.73;14426.95;38.78
+2025-01;Marketing e vendas;Despesa comercial;13327.970000000001;13257.2;70.77000000000004
+2025-12;Juros e tarifas bancárias;Despesa financeira;0.0;92222.07;0.0
+2025-12;Energia elétrica;Despesa fixa;0.0;67038.65;0.0
+2025-12;Folha de pagamento;Despesa fixa;0.0;372711.75;0.0
+2025-12;Impostos;Tributos;0.0;85881.82;0.0
+2025-12;Matéria-prima;Despesa operacional;0.0;507689.86;0.0
+2025-12;Manutenção industrial;Despesa operacional;0.0;62657.71;0.0
+2025-12;Marketing e vendas;Despesa comercial;0.0;139825.78;0.0
+2025-12;Despesas administrativas;Despesa fixa;0.0;55331.54;0.0
+2025-12;Sistemas e TI;Despesa fixa;0.0;91766.26;0.0
+2025-12;Embalagens;Despesa operacional;0.0;78390.05;0.0
+2025-11;Marketing e vendas;Despesa comercial;0.0;60217.58;0.0
+2025-11;Transporte;Despesa operacional;0.0;219982.19;0.0
+2025-11;Sistemas e TI;Despesa fixa;0.0;62154.54;0.0
+2025-11;Matéria-prima;Despesa operacional;0.0;391353.43;0.0
+2025-11;Manutenção industrial;Despesa operacional;0.0;169669.59;0.0
+2025-11;Juros e tarifas bancárias;Despesa financeira;0.0;57476.35;0.0
+2025-11;Impostos;Tributos;0.0;187336.43;0.0
+2025-11;Folha de pagamento;Despesa fixa;0.0;639716.24;0.0
+2025-11;Energia elétrica;Despesa fixa;0.0;176388.79;0.0
+2025-11;Embalagens;Despesa operacional;0.0;100338.59;0.0
+2025-11;Despesas administrativas;Despesa fixa;0.0;84946.89;0.0
+2025-12;Transporte;Despesa operacional;0.0;194795.83;0.0
