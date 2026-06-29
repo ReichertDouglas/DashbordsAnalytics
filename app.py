@@ -60,84 +60,116 @@ app.layout = html.Div(
     style={
         'backgroundColor': "#5690e6",
         'fontFamily': 'Arial, sans-serif',
-        'padding': '30px',
-        'margin': '0px',
-        'maxHeight': '100vh'
+        'height': '100vh',
+        'margin': '0',
+        'padding': '10px',
+        'display': 'flex',
+        'justifyContent': 'center',
+        'alignItems': 'center'
     },
-    children=[        
+
+    children=[
         html.Div(
             style={
+                'width': '95%',
                 'maxWidth': '1200px',
-                'margin': '0 auto',
+                'height': '98vh',
+                'display': 'flex',
+                'flexDirection': 'column',
+                'justifyContent': 'space-between'
             },
+
             children=[
-                # CARD DE CABEÇALHO
+
+                # TÍTULO
                 html.Div(
                     style={
-                        'backgroundColor': '#ffffff', 
-                        'padding': '25px', 
-                        'borderRadius': '10px', 
+                        'backgroundColor': '#ffffff',
+                        'padding': '12px',
+                        'borderRadius': '10px',
                         'boxShadow': '0 4px 6px rgba(0,0,0,0.05)',
-                        'marginBottom': '20px',
                         'textAlign': 'center'
                     },
                     children=[
                         html.H2(
-                            'Dashboard Financeiro - Indústria TEKA', 
-                            style={'color': '#2c3e50', 'marginTop': '0', 'marginBottom': '10px'}
-                        ),
+                            "Dashboard Financeiro - Indústria TEKA",
+                            style={
+                                'margin': '0',
+                                'color': '#2c3e50'
+                            }
+                        )
                     ]
                 ),
 
-                
+                # DOIS GRÁFICOS
                 html.Div(
                     style={
                         'display': 'flex',
-                        'justify-content': 'space-between',
+                        'justifyContent': 'space-between',
+                        'gap': '20px',
+                        'flex': '1',
+                        'marginTop': '15px',
+                        'marginBottom': '15px'
                     },
+
                     children=[
+
                         html.Div(
                             style={
-                                'backgroundColor': '#ffffff', 
-                                'padding': '20px', 
-                                'borderRadius': '10px', 
-                                'marginBottom': '20px',
-                                'boxShadow': '0 4px 6px rgba(0,0,0,0.05)',
+                                'flex': '1',
+                                'backgroundColor': '#ffffff',
+                                'borderRadius': '10px',
+                                'padding': '10px',
+                                'boxShadow': '0 4px 6px rgba(0,0,0,0.05)'
                             },
+
                             children=[
-                                dcc.Graph(figure=fig_inadimplencia, style={'height': '20vh', 'width': '390px'})
+                                dcc.Graph(
+                                    figure=fig_inadimplencia,
+                                    style={'height': '100%'}
+                                )
                             ]
                         ),
-                        
+
                         html.Div(
                             style={
-                                'backgroundColor': '#ffffff', 
-                                'padding': '20px', 
-                                'borderRadius': '10px', 
-                                'marginBottom': '20px',
-                                'boxShadow': '0 4px 6px rgba(0,0,0,0.05)',
+                                'flex': '1',
+                                'backgroundColor': '#ffffff',
+                                'borderRadius': '10px',
+                                'padding': '10px',
+                                'boxShadow': '0 4px 6px rgba(0,0,0,0.05)'
                             },
+
                             children=[
-                                dcc.Graph(figure=fig_despesas, style={'height': '20vh', 'width': '390px'})
+                                dcc.Graph(
+                                    figure=fig_despesas,
+                                    style={'height': '100%'}
+                                )
                             ]
                         ),
                     ]
                 ),
 
+                # TERCEIRO GRÁFICO
                 html.Div(
                     style={
-                        'backgroundColor': '#ffffff', 
-                        'padding': '20px', 
-                        'borderRadius': '10px', 
-                        'marginBottom': '20px',
+                        'flex': '1.2',
+                        'backgroundColor': '#ffffff',
+                        'borderRadius': '10px',
+                        'padding': '10px',
                         'boxShadow': '0 4px 6px rgba(0,0,0,0.05)'
                     },
+
                     children=[
-                        dcc.Graph(figure=fig_caixa)
+                        dcc.Graph(
+                            figure=fig_caixa,
+                            style={'height': '100%'}
+                        )
                     ]
-                ),
+                )
+
             ]
-        ),
+        )
     ]
 )
 
